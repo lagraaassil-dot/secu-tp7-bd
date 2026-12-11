@@ -1,0 +1,115 @@
+/* Conteneur : bloc centré, police Calibri par défaut, ombre légère */
+#table_container {
+    width: 80%;
+    margin: 40px auto;
+    padding: 10px;
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Tableau : pleine largeur, bordures fusionnées */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Cellules (en-tête et lignes) : marges et bordure fine */
+th, td {
+    padding: 10px;
+    border: 1px solid #e3e3e3;
+}
+
+/* En-tête : fond bleu, texte blanc en gras */
+th {
+    background-color: #007bbd;
+    color: #fff;
+    font-weight: bold;
+    border-color: #fff;
+}
+
+/* Colonnes numériques (N°, Points) : étroites et centrées */
+.col_number {
+    width: 70px;
+    text-align: center;
+}
+
+/* Colonnes de texte (Nom, Prénom) : alignées à gauche */
+.col_text {
+    text-align: left;
+}
+
+/* Titres Nom/Prénom : centrés dans l'en-tête */
+th.col_text {
+    text-align: center;
+}
+
+/* Résumé : éléments alignés à gauche et à droite */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f2f2f2;
+    padding: 5px 10px;
+    margin-top: 2px;
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Paragraphes du résumé sans marge */
+#container_summary p {
+    margin: 0;
+}
+
+/* Bouton Ajouter : vert */
+.btn-add {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Conteneur des boutons : alignés à droite */
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Bouton Supprimer : rouge */
+.btn-del {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Bouton Modifier : noir */
+.btn-update {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Bouton Console Tableau : marron */
+.btn-consol {
+    background-color: #ad7908;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
